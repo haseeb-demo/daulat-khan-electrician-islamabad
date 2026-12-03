@@ -1,0 +1,7 @@
+# Demo by H
+
+## LLM Resources
+
+- [Full Content](/daulat-khan-electrician-islamabad/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](http://localhost/daulat-khan-electrician-islamabad/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](http://localhost/daulat-khan-electrician-islamabad/robots.txt): Crawler rules and permissions.
